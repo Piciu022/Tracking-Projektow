@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Projekty — panel przeglądowy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1>Projekty</h1>
+      <p class="subtitle">Co robię i co te narzędzia potrafią</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="projects" class="projects-grid" aria-label="Projekty"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Opisy projektów i funkcji pisane ręcznie.</p>
+  </footer>
+
+  <template id="project-card-template">
+    <article class="project-card">
+      <div class="project-card-head">
+        <h3 class="project-name"></h3>
+        <span class="status-badge"></span>
+      </div>
+      <p class="project-description"></p>
+      <div class="tech-chips"></div>
+
+      <div class="summary-block" hidden>
+        <div class="summary-head">
+          <span class="summary-icon">📋</span>
+          <span class="summary-title">Co nowego</span>
+          <span class="summary-period"></span>
+        </div>
+        <p class="summary-text"></p>
+        <button class="toggle-older-summaries" type="button" aria-expanded="false" hidden>
+          Starsze podsumowania ▾
+        </button>
+        <ol class="older-summaries" hidden></ol>
+      </div>
+
+      <div class="features-block" hidden>
+        <div class="features-title">🧩 Funkcje</div>
+        <ol class="features-list"></ol>
+      </div>
+
+      <div class="waiting-on" hidden>
+        <span class="waiting-icon">🚧</span>
+        <span class="waiting-text"></span>
+      </div>
+    </article>
+  </template>
+
+  <template id="feature-item-template">
+    <li class="feature-item">
+      <div class="feature-head">
+        <span class="feature-bullet">▪</span>
+        <span class="feature-name"></span>
+        <span class="feature-status" hidden></span>
+      </div>
+      <p class="feature-description"></p>
+      <ul class="feature-added"></ul>
+    </li>
+  </template>
+
+  <template id="older-summary-template">
+    <li class="older-summary-item">
+      <span class="older-summary-period"></span>
+      <p class="older-summary-text"></p>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

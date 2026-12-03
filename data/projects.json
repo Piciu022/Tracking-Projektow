@@ -1,0 +1,50 @@
+{
+  "projects": [
+    {
+      "id": "codeshare-assistant",
+      "name": "Codeshare Assistant",
+      "status": "aktywny",
+      "tech": [
+        "Python",
+        "Streamlit",
+        "Databricks Apps"
+      ],
+      "description": "Aplikacja Streamlit (Databricks App) do analizy połączeń codeshare — trzy zakładki: BaseMap, Conflict Handler i Ustawienia, z żywym połączeniem do rozkładu partnerskiego i rozkładu LOT."
+    },
+    {
+      "id": "slots-monitoring",
+      "name": "Slots Monitoring (DOR App)",
+      "status": "aktywny",
+      "tech": [
+        "Python",
+        "Streamlit"
+      ],
+      "description": "Dashboard do monitorowania wykonania slotów i rejsów - czasy blokowe, kody i przyczyny opóźnień, filtry dat i lotnisk, wykrywanie systematycznych przekroczeń bloku."
+    },
+    {
+      "id": "slots-tracker",
+      "name": "Slots Tracker",
+      "status": "aktywny",
+      "tech": [
+        "Python",
+        "Streamlit",
+        "Databricks Apps"
+      ],
+      "description": "Narzędzie dla działu koordynacji slotów LOT/WAW: porównywanie wersji plików rozkładowych i slotowych (klasyfikacja zmian wg kodów IATA SCR), analiza obłożenia limitów dzień/noc na WAW, ciągłe porównanie planu LOT z faktycznie przyznanymi slotami (Outstation Slots), sprawdzanie NOTAM na żywo vs rozkład, trwałe archiwum plików."
+    },
+    {
+      "id": "zmiany-rozkladowe",
+      "name": "Zmiany Rozkładowe",
+      "status": "aktywny",
+      "tech": [],
+      "description": "Utworzenie raportu / aplikacji, która będzie rozsyłała listę zmian wykonanych w ubiegłym tygodniu, z podziałem na kierunki zgodowe."
+    },
+    {
+      "id": "avih-pnr-check",
+      "name": "AVIH / PNR - Check",
+      "status": "aktywny",
+      "tech": [],
+      "description": "Automatyczna kontrola rejsów z przewożonymi zwierzętami (AVIH) pod kątem tego, czy przydzielony samolot ma wentylację luku bagażowego."
+    }
+  ]
+}

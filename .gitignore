@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# lokalne, nie publikować (prywatne nazwy repo/ścieżki, instrukcje robocze)
+CLAUDE.md
+.claude/
+projects.yaml
